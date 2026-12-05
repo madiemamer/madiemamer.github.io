@@ -46,7 +46,7 @@
       <video src="{{ . | relURL }}" {{ with $p.Params.poster }}poster="{{ . | relURL }}" {{ end }}autoplay muted loop playsinline></video>
       {{- else -}}
       {{- with $p.Params.image -}}
-      <img src="{{ . | relURL }}" alt="{{ $p.Title }}" loading="lazy" />
+      <img src="{{ . | relURL }}" alt="{{ $p.Title }}" loading="lazy"{{ if $p.Params.transparent }} class="transparent"{{ end }} />
       {{- else -}}
       <div class="research-placeholder">Figure coming soon</div>
       {{- end -}}

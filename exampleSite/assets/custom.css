@@ -299,6 +299,17 @@ html .prose .research-body a { color: inherit !important; }
   border: 1px solid rgba(0,0,0,0.08) !important;
   background: #fff !important;
 }
+/* Figures with a see-through background (transparent: true in the topic file):
+   no white box or border, so the page color shows through */
+.research-media img.transparent {
+  background: transparent !important;
+  border: none !important;
+}
+/* In dark mode, give them a soft light backing so dark axis labels stay readable */
+html.dark .research-media img.transparent {
+  background: #F8F7F5 !important;
+  border-radius: 12px !important;
+}
 .research-placeholder {
   aspect-ratio: 3 / 2 !important;
   display: flex !important;
@@ -368,9 +379,12 @@ html .prose .research-body a { color: inherit !important; }
   width: 100% !important;
   aspect-ratio: 4 / 3 !important;
   object-fit: contain !important;
-  background: #fff !important;
+  background: transparent !important;   /* lets see-through figures show the page color */
   border: 1px solid rgba(0,0,0,0.08) !important;
   margin: 0 !important;
+}
+html.dark .gallery-item img {
+  background: #F8F7F5 !important;       /* light backing in dark mode, for readable labels */
 }
 .gallery-item figcaption {
   font-family: "JetBrains Mono", monospace !important;
