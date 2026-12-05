@@ -8,5 +8,3 @@ layout: gallery
 # "Subglacial plumes". A number at the start of the name (like "01-") sets
 # the order and is left out of the caption.
 ---
-
-Illustrations and figures I make to explain ice–ocean processes, and the natural world beyond them.
