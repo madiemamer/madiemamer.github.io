@@ -20,7 +20,7 @@ A lesson introducing how the ocean melts glaciers and ice shelves, and why it ma
 
 ## Guest lectures
 
-**Polar Oceans**
+**Polar Oceans** · Fall 2026
 
 **Ice–Ocean Interactions** · Spring 2025
 
