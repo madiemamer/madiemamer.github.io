@@ -5,16 +5,25 @@
   </header>
   <section>{{- .Content -}}</section>
 
-  <!-- Every image in this page's folder, in file-name order -->
+  {{- $images := sort (.Resources.ByType "image") "Name" -}}
+
+  <!-- Vector illustration: images directly in this page's folder -->
+  <h2>Vector illustration</h2>
   <div class="gallery not-prose">
-    {{- range sort (.Resources.ByType "image") "Name" -}}
-    {{- $caption := .Name | path.BaseName | replaceRE "[-_]+" " " | strings.FirstUpper -}}
-    <figure class="gallery-item">
-      <a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
-        <img src="{{ .RelPermalink }}" alt="{{ $caption }}" loading="lazy" />
-      </a>
-      <figcaption>{{ $caption }}</figcaption>
-    </figure>
+    {{- range $images -}}
+    {{- if not (strings.Contains .Name "/") -}}
+    {{- partial "gallery-item.html" . -}}
+    {{- end -}}
+    {{- end -}}
+  </div>
+
+  <!-- Scientific illustration: images in the scientific/ folder -->
+  <h2>Scientific illustration</h2>
+  <div class="gallery not-prose">
+    {{- range $images -}}
+    {{- if strings.HasPrefix .Name "scientific/" -}}
+    {{- partial "gallery-item.html" . -}}
+    {{- end -}}
     {{- end -}}
   </div>
 </article>

@@ -1,0 +1,7 @@
+{{- $caption := .Name | path.Base | path.BaseName | replaceRE "^[0-9]+[-_]" "" | replaceRE "[-_]+" " " | strings.FirstUpper -}}
+<figure class="gallery-item">
+  <a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
+    <img src="{{ .RelPermalink }}" alt="{{ $caption }}" loading="lazy" />
+  </a>
+  <figcaption>{{ $caption }}</figcaption>
+</figure>

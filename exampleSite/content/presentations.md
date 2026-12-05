@@ -5,7 +5,7 @@ title: "Presentations"
 ## Talks
 
 **Novel Regimes of Ice–Ocean Interactions**  
-Department Seminar, University of Wisconsin–Madison · April 2025
+Department Seminar, University of Wisconsin–Madison · April 2025 · [Watch the talk](https://www.youtube.com/watch?v=OxVYito5r68)
 
 **Controls and Fluid Processes of Seawater Intrusion Beyond Glacier Grounding Lines** *(invited)*  
 AGU Fall Meeting, Washington, D.C. · December 2024  

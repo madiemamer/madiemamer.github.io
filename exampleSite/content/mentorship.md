@@ -2,12 +2,10 @@
 title: "Mentorship & Outreach"
 ---
 
-Mentoring students and sharing science beyond the university are some of the most rewarding parts of my work.
-
 ## Research mentorship
 
 **UNC Sea Ice Project** · Undergraduate Research Mentor · UNC Chapel Hill  
-I mentor an undergraduate researcher at UNC Chapel Hill on a sea ice research project.
+I mentor three undergraduate researchers whose backgrounds span mathematics, biology, and physics. Together we are developing methods to grow laboratory sea ice for particle image velocimetry (PIV) experiments in a recirculating flume, to investigate how salty ice changes the dynamics of the boundary layer. Next, building on the students' strengths, we plan to grow diatoms within the sea ice to see how biology affects its melt and growth.
 
 **REU Mentor** · Summer 2024  
 I worked with an undergraduate from Spelman College exploring ICESat-2 elevation data across Antarctic ice shelf termini, building an automatic system for detecting "rampart–moat" structures at the ice shelf edge. Along the way, the student learned ice sheet science, remote sensing, and Python.

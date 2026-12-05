@@ -1,9 +1,12 @@
 ---
 title: "Science Illustration"
 layout: gallery
-# To add an illustration, upload the image into this folder (content/illustration/).
-# It shows up on the page automatically, captioned with its file name:
-# "subglacial-plumes.jpg" becomes "Subglacial plumes". Images appear in file-name order.
+# Two galleries, filled automatically from the images in this folder:
+#   Vector illustration     -> images directly in content/illustration/
+#   Scientific illustration -> images in content/illustration/scientific/
+# Each image is captioned with its file name: "subglacial-plumes.jpg" becomes
+# "Subglacial plumes". A number at the start of the name (like "01-") sets
+# the order and is left out of the caption.
 ---
 
-Illustrations and figures I make to explain ice–ocean processes.
+Illustrations and figures I make to explain ice–ocean processes, and the natural world beyond them.
