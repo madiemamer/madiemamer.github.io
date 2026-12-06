@@ -4,6 +4,9 @@ title: "Presentations"
 
 ## Talks
 
+**Insights on Heat, Salt, and Momentum Transport from a Meter-Scale, GPU-Accelerated Greenland Fjord Model** *(flash talk)*  
+Joint Commission on Ice Ocean Interactions Fall Workshop, Virtual · October 2026
+
 **Novel Regimes of Ice–Ocean Interactions**  
 Department Seminar, University of Wisconsin–Madison · April 2025 · [Watch the talk](https://www.youtube.com/watch?v=OxVYito5r68)
 
